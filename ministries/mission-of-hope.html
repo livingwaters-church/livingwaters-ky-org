@@ -105,7 +105,9 @@
         <!-- BALANCED TWO COLUMN DETAILS LAYOUT (3 CARDS LEFT / 3 CARDS RIGHT) -->
         <div class="media-split-row" style="align-items: stretch;">
 
-           <!-- BRANCH 1: SUMMER LUNCH PROGRAM -->
+            <!-- Left Column: 3 Outreach Program Cards -->
+            <div class="media-panel" style="flex: 1; display: flex; flex-direction: column; gap: 30px; background: transparent; border: none; padding: 0; box-shadow: none;">
+                <!-- BRANCH 1: SUMMER LUNCH PROGRAM -->
                 <div class="moh-glow-card" style="background: var(--bg-light); border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: 30px;">
                     <h3 style="color: var(--primary-blue); margin-bottom: 5px;">Ron Brown Memorial Lunch Program</h3>
                     <span style="display: inline-block; background: rgba(148, 163, 184, 0.14); color: #cbd5e1; border: 1px solid rgba(148, 163, 184, 0.45); font-size: 0.8rem; font-weight: 700; padding: 4px 10px; border-radius: 20px; text-transform: uppercase; margin-bottom: 15px;">Program Concluded • 2026 Final Season</span>
@@ -133,7 +135,7 @@
                         </p>
                     </div>
                 </div>
-                
+
                 <!-- BRANCH 3: MONTHLY PANTRY OUTREACH -->
                 <div class="moh-glow-card" style="background: var(--bg-light); border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: 30px;">
                     <h3 style="color: var(--primary-blue); margin-bottom: 5px;">Food Security & Pantry Services</h3>
@@ -141,17 +143,13 @@
 
                     <p>To help combat food insecurity locally, we host a dedicated monthly community distribution window—and keep food baskets available anytime for those facing a hunger crisis.</p>
 
-                    <div style="margin-top: 20px;">
-                        <!-- Elisha's Closet -->
-                        <div class="moh-glow-card" style="background: var(--bg-light); border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: 30px;">
-                            <h5 style="color: var(--primary-blue); margin-bottom: 8px; font-size: 1.05rem;">Elisha's Closet Pantry</h5>
-                            <p style="font-size: 0.9rem; margin-bottom: 8px;">Our local community resource pantry supplying emergency food packages and essential clothing support. Food baskets are also available anytime for families in hunger crisis.</p>
-                            <p style="font-size: 0.9rem; font-weight: 600; color: var(--accent-blue); margin-bottom: 4px;">📅 3rd Friday of each month</p>
-                            <p style="font-size: 0.88rem; font-weight: 600; color: var(--text-muted); margin: 0;">🧺 Hunger crisis food baskets: Available anytime</p>
-                        </div>
+                    <div style="margin-top: 20px; background: rgba(15, 23, 42, 0.35); border: 1px solid rgba(148, 163, 184, 0.25); border-radius: var(--radius-sm); padding: 18px;">
+                        <h5 style="color: var(--primary-blue); margin-bottom: 8px; font-size: 1.05rem;">Elisha's Closet Pantry</h5>
+                        <p style="font-size: 0.9rem; margin-bottom: 8px;">Our local community resource pantry supplying emergency food packages and essential clothing support. Food baskets are also available anytime for families in hunger crisis.</p>
+                        <p style="font-size: 0.9rem; font-weight: 600; color: var(--accent-blue); margin-bottom: 4px;">📅 3rd Friday of each month</p>
+                        <p style="font-size: 0.88rem; font-weight: 600; color: var(--text-muted); margin: 0;">🧺 Hunger crisis food baskets: Available anytime</p>
                     </div>
                 </div>
-
             </div>
 
             <!-- Right Column: 3 Cards (Leadership + Thanksgiving Giveaway + Video Spotlight) -->
@@ -173,7 +171,7 @@
                          onclick="openLightbox(this.src, this.alt)">
                     <p style="font-size: 0.78rem; color: var(--text-muted); margin: 4px 0 0;">Click card to view larger</p>
 
-                   <div class="volunteer-email-list">
+                    <div class="volunteer-email-list">
                         <div><a href="mailto:dawn_thomas_5@msn.com?subject=A%20Mission%20of%20Hope%20Volunteering">dawn_thomas_5@msn.com</a></div>
                         <div><a href="mailto:media@livingwaters-ky.org?subject=A%20Mission%20of%20Hope%20Volunteering">media@livingwaters-ky.org</a></div>
                     </div>
@@ -184,31 +182,6 @@
 
                 <!-- CARD 2: ANNUAL THANKSGIVING BASKET GIVEAWAY -->
                 <div style="background: var(--bg-white); border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: 30px;">
-                    <!-- Omitted Thanksgiving text & menu
-                    <h3 style="color: var(--primary-blue); margin-bottom: 5px;">Annual Thanksgiving Basket Giveaway</h3>
-                    <span style="display: inline-block; background: #fef3c7; color: #b45309; font-size: 0.8rem; font-weight: 700; padding: 4px 10px; border-radius: 20px; text-transform: uppercase; margin-bottom: 15px;">Seasonal Outreach</span>
-
-                    <p>Blessing local Oak Grove families with complete Thanksgiving dinner baskets so every household can share a warm holiday meal around the table.</p>
-
-                    <div style="margin: 20px 0; background: var(--bg-light); padding: 20px; border-radius: var(--radius-sm);">
-                        <h5 style="color: var(--primary-blue); margin-bottom: 5px;">Event Logistics:</h5>
-                        <p style="font-size: 0.95rem; margin-bottom: 4px;">📅 <strong>Saturday, November 21st @ 11:30 AM</strong></p>
-                        <p style="font-size: 0.95rem;">📍 <strong>Living Waters Community Church / Oak Grove</strong></p>
-                    </div>
-
-                    <div style="background: var(--bg-light); padding: 20px; border-radius: var(--radius-sm); border-left: 4px solid var(--accent-blue); margin-bottom: 20px;">
-                        <h5 style="color: var(--primary-blue); margin-bottom: 10px;">Holiday Basket Items Needed:</h5>
-                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; font-size: 0.9rem; color: var(--text-muted);">
-                            <div>• Frozen Turkeys & Hams</div>
-                            <div>• Stuffing Mix & Instant Potatoes</div>
-                            <div>• Canned Green Beans & Corn</div>
-                            <div>• Cranberry Sauce & Gravy</div>
-                            <div>• Dinner Rolls & Pie Crusts</div>
-                            <div>• Canned Yams & Pumpkin</div>
-                        </div>
-                    </div>
-                    -->
-
                     <h5 style="color: var(--primary-blue); margin-bottom: 4px;">Thanksgiving Outreach Photos</h5>
                     <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0;">Click any photo to view full size.</p>
 
@@ -258,35 +231,13 @@
         <img id="lightbox-img" src="" alt="">
     </div>
 
-    <!-- GLOBAL FOOTER 
-    <footer class="global-footer">
-        <div class="footer-grid">
-            <div class="footer-col">
-                <h4>Living Waters</h4>
-                <p>Serving God, Loving People, Changing Lives.</p>
-            </div>
-            <div class="footer-col">
-                <h4>Gathering Times</h4>
-                <p>Sunday Worship: 10:30 AM</p>
-                <p>Tuesday Bible Study: 5:00 PM</p>
-            </div>
-            <div class="footer-col">
-                <h4>Mailing Address</h4>
-                <p>PO Box 1125<br>Oak Grove, KY 42262</p>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>© 2026 Living Waters Community Church. All rights reserved.</p>
-        </div>
-    </footer> -->
-
-     <!-- GLOBAL FOOTER -->
-    <div id="global-footer"></div> 
+    <!-- GLOBAL FOOTER -->
+    <div id="global-footer"></div>
 
     <!-- SCRIPTS -->
-    <script src="../assets/JS/theme.js"></script>
-    <script src="../assets/JS/ticker.js"></script>
-    <script src="../assets/JS/footer.js"></script>
+    <script src="../assets/js/theme.js"></script>
+    <script src="../assets/js/ticker.js"></script>
+    <script src="../assets/js/footer.js"></script>
     <script>
         function copyVolunteerEmails() {
             const emails = 'dawn_thomas_5@msn.com, media@livingwaters-ky.org';
