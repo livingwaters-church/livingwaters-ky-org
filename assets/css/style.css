@@ -1609,6 +1609,66 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 /* ==========================================================================
    12. ANNOUNCEMENT SYSTEM UTILITIES (INFINITE NO-GAP LOOPS)
    ========================================================================== */
+.thumb-ticker {
+    overflow: hidden;
+    background: #0f172a;
+    border-top: 1px solid #1e293b;
+    border-bottom: 1px solid #1e293b;
+    padding: 12px 0;
+}
+
+.thumb-ticker-track {
+    display: flex;
+    gap: 16px;
+    width: max-content;
+    animation: thumbScroll 32s linear infinite;
+}
+
+.thumb-ticker:hover .thumb-ticker-track {
+    animation-play-state: paused;
+}
+
+.thumb-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 190px;
+    flex-shrink: 0;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 8px;
+    text-decoration: none;
+    color: #f8fafc;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.thumb-card:hover {
+    border-color: #38bdf8;
+    transform: translateY(-2px);
+}
+
+.thumb-card img {
+    width: 100%;
+    height: 95px;
+    object-fit: contain;
+    background: #0f172a;
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+
+.thumb-card span {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.25;
+}
+
+@keyframes thumbScroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
 .ticker-wrap {
     width: 100%;
     background-color: #0f172a;
