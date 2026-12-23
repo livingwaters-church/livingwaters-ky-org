@@ -2205,3 +2205,55 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     text-align: center !important;
     margin-top: 6px;
 }
+
+/* Seamless horizontal flyer marquee for This Month & Next Month */
+.events-flex-row.events-scroll-row {
+    display: block !important;
+    overflow: hidden !important;
+    width: 100%;
+    padding: 8px 0 14px;
+}
+
+.events-scroll-row .events-scroll-track {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center;
+    gap: 16px;
+    width: max-content !important;
+    animation: eventsRowScroll var(--scroll-duration, 36s) linear infinite;
+}
+
+.events-scroll-row:hover .events-scroll-track {
+    animation-play-state: paused;
+}
+
+.events-scroll-row .event-flyer-item {
+    flex: 0 0 240px !important;
+    width: 240px !important;
+    height: 150px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #0f172a;
+    border: 1px solid #334155;
+}
+
+.events-scroll-row .event-flyer-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+@keyframes eventsRowScroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .events-scroll-row .events-scroll-track {
+        animation: none;
+        flex-wrap: wrap !important;
+        width: auto !important;
+    }
+}
