@@ -2471,3 +2471,73 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 
 }
 
+
+/* ==========================================
+   PASTOR MEMORIAL - ABOUT PAGE
+=========================================== */
+
+.pastor-memorial-section {
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.pastor-memorial-card {
+    width: 100%;
+    max-width: 380px;
+    background: rgba(15, 23, 42, 0.55);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    border-radius: 12px;
+    padding: 25px 22px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+}
+
+.pastor-memorial-label {
+    display: block;
+    color: #38bdf8;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 14px;
+}
+
+.pastor-memorial-photo {
+    width: 115px;
+    height: 115px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 50%;
+    border: 3px solid #38bdf8;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.3);
+}
+
+.pastor-memorial-card h3 {
+    margin: 12px 0 0;
+    color: #ffffff;
+    font-size: 1.2rem;
+}
+
+.pastor-memorial-dates {
+    margin: 5px 0 18px;
+    font-size: 0.85rem;
+    color: #bfdbfe;
+}
+
+.pastor-memorial-button {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+.pastor-memorial-button:hover {
+    background: #7dd3fc;
+}
+
+
