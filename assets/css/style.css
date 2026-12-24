@@ -2440,11 +2440,11 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 @media (max-width: 600px) {
 
     .lw-hero {
-        padding: 55px 18px;
+        padding: 35px 18px;
     }
 
     .lw-hero h1 {
-        font-size: clamp(2rem, 8vw, 2.6rem);
+        font-size: 2.1rem;
     }
 
     .lw-hero-content > p {
@@ -2458,7 +2458,9 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 
     .lw-btn-primary,
     .lw-btn-outline {
-        text-align: center;
+       padding-top: 11px;
+       padding-bottom: 11px;
+       text-align: center;
     }
 
     .lw-welcome-video {
