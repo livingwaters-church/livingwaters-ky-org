@@ -2257,3 +2257,217 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
         width: auto !important;
     }
 }
+
+
+/* ==========================================
+   HOMEPAGE HERO SECTION
+=========================================== */
+
+.lw-hero {
+    background: linear-gradient(
+        135deg,
+        #0f172a 0%,
+        #1e3a8a 100%
+    );
+    color: #ffffff;
+    padding: 75px 20px;
+    border-bottom: 4px solid #38bdf8;
+}
+
+.lw-hero-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.lw-hero-content {
+    max-width: 780px;
+}
+
+.lw-hero-label {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0f172a;
+    font-weight: 800;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 6px 14px;
+    border-radius: 4px;
+}
+
+.lw-hero h1 {
+    font-size: clamp(2.3rem, 5vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 22px 0;
+    letter-spacing: -0.03em;
+}
+
+.lw-hero-content > p {
+    color: #bfdbfe;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 0 auto 32px;
+}
+
+.lw-hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.lw-btn-primary {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: background 0.2s ease;
+}
+
+.lw-btn-primary:hover {
+    background: #7dd3fc;
+}
+
+.lw-btn-outline {
+    display: inline-block;
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    text-decoration: none;
+    padding: 12px 26px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+
+.lw-btn-outline:hover {
+    background: #ffffff;
+    color: #0f172a;
+}
+
+
+/* ==========================================
+   CHURCH WELCOME VIDEO
+=========================================== */
+
+.lw-welcome-video {
+    max-width: 820px;
+    margin: 36px auto 0;
+    padding: 0 20px;
+}
+
+.lw-video-container {
+    background: rgba(15, 23, 42, 0.85);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    backdrop-filter: blur(8px);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+.lw-video-thumbnail {
+    min-height: 250px;
+    background: radial-gradient(
+        circle at center,
+        rgba(30, 58, 138, 0.65) 0%,
+        rgba(15, 23, 42, 0.95) 100%
+    );
+    border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.lw-coming-soon {
+    display: inline-block;
+    background: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.45);
+    padding: 6px 16px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.lw-video-thumbnail p {
+    color: #e2e8f0;
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.lw-video-caption {
+    padding: 25px;
+    text-align: center;
+}
+
+.lw-video-caption h3 {
+    color: #ffffff;
+    margin: 0 0 10px;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.lw-video-caption p {
+    color: #93c5fd;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+=========================================== */
+
+@media (max-width: 600px) {
+
+    .lw-hero {
+        padding: 55px 18px;
+    }
+
+    .lw-hero h1 {
+        font-size: clamp(2rem, 8vw, 2.6rem);
+    }
+
+    .lw-hero-content > p {
+        font-size: 1rem;
+    }
+
+    .lw-hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .lw-btn-primary,
+    .lw-btn-outline {
+        text-align: center;
+    }
+
+    .lw-welcome-video {
+        margin-top: 25px;
+    }
+
+    .lw-video-thumbnail {
+        min-height: 200px;
+    }
+
+}
+
