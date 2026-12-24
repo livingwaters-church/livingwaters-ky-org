@@ -2573,4 +2573,27 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     background: #7dd3fc;
 }
 
+/* Container for Logo + Text */
+.brand-identity {
+    display: flex;
+    align-items: center;
+    gap: 12px; /* Space between logo and text */
+    text-decoration: none;
+}
+
+/* Circular Logo Styling */
+.brand-logo {
+    width: 48px;  /* Adjust size as needed */
+    height: 48px;
+    border-radius: 50%; /* Hides the black square corners */
+    object-fit: cover;
+    display: block;
+}
+
+/* Stacks "Living Waters" and "Community Church" vertically */
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
 
