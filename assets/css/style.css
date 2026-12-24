@@ -2259,8 +2259,9 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 
+
 /* ==========================================
-   HOMEPAGE HERO SECTION
+   HOMEPAGE HERO SECTION - COMPACT
 =========================================== */
 
 .lw-hero {
@@ -2270,7 +2271,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
         #1e3a8a 100%
     );
     color: #ffffff;
-    padding: 75px 20px;
+    padding: 40px 20px;
     border-bottom: 4px solid #38bdf8;
 }
 
@@ -2292,34 +2293,34 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     background: #38bdf8;
     color: #0f172a;
     font-weight: 800;
-    font-size: 0.8rem;
+    font-size: 0.75rem;
     text-transform: uppercase;
     letter-spacing: 2px;
-    padding: 6px 14px;
+    padding: 5px 12px;
     border-radius: 4px;
 }
 
 .lw-hero h1 {
-    font-size: clamp(2.3rem, 5vw, 3.5rem);
+    font-size: clamp(2rem, 4vw, 3rem);
     font-weight: 800;
-    line-height: 1.1;
-    margin: 22px 0;
+    line-height: 1.08;
+    margin: 15px 0;
     letter-spacing: -0.03em;
 }
 
 .lw-hero-content > p {
     color: #bfdbfe;
-    font-size: 1.15rem;
-    line-height: 1.7;
+    font-size: 1rem;
+    line-height: 1.5;
     max-width: 650px;
-    margin: 0 auto 32px;
+    margin: 0 auto 22px;
 }
 
 .lw-hero-buttons {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 15px;
+    gap: 12px;
 }
 
 .lw-btn-primary {
@@ -2327,10 +2328,10 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     background: #38bdf8;
     color: #0f172a;
     text-decoration: none;
-    padding: 14px 28px;
+    padding: 11px 24px;
     border-radius: 6px;
     font-weight: 700;
-    font-size: 1rem;
+    font-size: 0.95rem;
     transition: background 0.2s ease;
 }
 
@@ -2344,10 +2345,10 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     color: #ffffff;
     border: 2px solid #ffffff;
     text-decoration: none;
-    padding: 12px 26px;
+    padding: 9px 22px;
     border-radius: 6px;
     font-weight: 600;
-    font-size: 1rem;
+    font-size: 0.95rem;
     transition: all 0.2s ease;
 }
 
@@ -2355,6 +2356,36 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     background: #ffffff;
     color: #0f172a;
 }
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+=========================================== */
+
+@media (max-width: 600px) {
+
+    .lw-hero {
+        padding: 32px 18px;
+    }
+
+    .lw-hero h1 {
+        font-size: 2rem;
+    }
+
+    .lw-hero-content > p {
+        font-size: 0.95rem;
+    }
+
+    .lw-hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .lw-btn-primary,
+    .lw-btn-outline {
+        text-align: center;
+    }
+}
+
 
 
 /* ==========================================
