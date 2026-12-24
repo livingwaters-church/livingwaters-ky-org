@@ -2574,26 +2574,32 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* Container for Logo + Text */
-.brand-identity {
-    display: flex;
+.global-header .brand-identity {
+    display: inline-flex;
+    flex-direction: row;
     align-items: center;
+    justify-content: flex-start;
     gap: 12px; /* Space between logo and text */
+    flex: 0 0 auto;
+    margin: 0;
+    text-align: left;
     text-decoration: none;
 }
 
 /* Circular Logo Styling */
-.brand-logo {
+.global-header .brand-logo {
     width: 48px;  /* Adjust size as needed */
     height: 48px;
+    flex: 0 0 48px;
     border-radius: 50%; /* Hides the black square corners */
     object-fit: cover;
     display: block;
 }
 
 /* Stacks "Living Waters" and "Community Church" vertically */
-.brand-text {
+.global-header .brand-text {
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
     justify-content: center;
 }
-
