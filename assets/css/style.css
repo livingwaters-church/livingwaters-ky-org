@@ -2265,13 +2265,9 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 =========================================== */
 
 .lw-hero {
-    background: linear-gradient(
-        135deg,
-        #0f172a 0%,
-        #1e3a8a 100%
-    );
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
     color: #ffffff;
-    padding: 40px 20px;
+    padding: 32px 20px;
     border-bottom: 4px solid #38bdf8;
 }
 
@@ -2293,27 +2289,27 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     background: #38bdf8;
     color: #0f172a;
     font-weight: 800;
-    font-size: 0.75rem;
+    font-size: 0.72rem;
     text-transform: uppercase;
     letter-spacing: 2px;
-    padding: 5px 12px;
+    padding: 4px 11px;
     border-radius: 4px;
 }
 
 .lw-hero h1 {
-    font-size: clamp(2rem, 4vw, 3rem);
+    font-size: clamp(1.85rem, 3.6vw, 2.65rem);
     font-weight: 800;
     line-height: 1.08;
-    margin: 15px 0;
+    margin: 12px 0;
     letter-spacing: -0.03em;
 }
 
 .lw-hero-content > p {
     color: #bfdbfe;
-    font-size: 1rem;
-    line-height: 1.5;
-    max-width: 650px;
-    margin: 0 auto 22px;
+    font-size: 0.96rem;
+    line-height: 1.45;
+    max-width: 640px;
+    margin: 0 auto 18px;
 }
 
 .lw-hero-buttons {
@@ -2323,16 +2319,20 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     gap: 12px;
 }
 
-.lw-btn-primary {
+.lw-btn-primary,
+.lw-btn-outline {
     display: inline-block;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 0.92rem;
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.lw-btn-primary {
     background: #38bdf8;
     color: #0f172a;
-    text-decoration: none;
-    padding: 11px 24px;
-    border-radius: 6px;
+    padding: 10px 22px;
     font-weight: 700;
-    font-size: 0.95rem;
-    transition: background 0.2s ease;
 }
 
 .lw-btn-primary:hover {
@@ -2340,16 +2340,11 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 .lw-btn-outline {
-    display: inline-block;
     background: transparent;
     color: #ffffff;
     border: 2px solid #ffffff;
-    text-decoration: none;
-    padding: 9px 22px;
-    border-radius: 6px;
+    padding: 8px 20px;
     font-weight: 600;
-    font-size: 0.95rem;
-    transition: all 0.2s ease;
 }
 
 .lw-btn-outline:hover {
@@ -2358,44 +2353,20 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================
-   MOBILE RESPONSIVENESS
+   WELCOME VIDEO & MEET OUR PASTOR SHOWCASE
 =========================================== */
 
-@media (max-width: 600px) {
-
-    .lw-hero {
-        padding: 32px 18px;
-    }
-
-    .lw-hero h1 {
-        font-size: 2rem;
-    }
-
-    .lw-hero-content > p {
-        font-size: 0.95rem;
-    }
-
-    .lw-hero-buttons {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .lw-btn-primary,
-    .lw-btn-outline {
-        text-align: center;
-    }
+.lw-home-showcase {
+    padding: 24px 20px 44px;
 }
 
-
-
-/* ==========================================
-   CHURCH WELCOME VIDEO
-=========================================== */
-
-.lw-welcome-video {
-    max-width: 820px;
-    margin: 36px auto 0;
-    padding: 0 20px;
+.lw-showcase-grid {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
 }
 
 .lw-video-container {
@@ -2405,10 +2376,14 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 .lw-video-thumbnail {
-    min-height: 250px;
+    flex: 1;
+    min-height: 175px;
     background: radial-gradient(
         circle at center,
         rgba(30, 58, 138, 0.65) 0%,
@@ -2420,7 +2395,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 20px;
+    padding: 18px;
 }
 
 .lw-coming-soon {
@@ -2428,58 +2403,116 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     background: rgba(56, 189, 248, 0.15);
     color: #38bdf8;
     border: 1px solid rgba(56, 189, 248, 0.45);
-    padding: 6px 16px;
+    padding: 5px 14px;
     border-radius: 999px;
-    font-size: 0.8rem;
+    font-size: 0.75rem;
     font-weight: 800;
     text-transform: uppercase;
-    letter-spacing: 1.5px;
-    margin-bottom: 12px;
+    letter-spacing: 1.4px;
+    margin-bottom: 10px;
+    width: fit-content;
 }
 
 .lw-video-thumbnail p {
     color: #e2e8f0;
-    font-size: 1.15rem;
+    font-size: 1.05rem;
     font-weight: 600;
     margin: 0;
 }
 
 .lw-video-caption {
-    padding: 25px;
+    padding: 18px 20px;
     text-align: center;
 }
 
 .lw-video-caption h3 {
     color: #ffffff;
-    margin: 0 0 10px;
-    font-size: 1.4rem;
+    margin: 0 0 6px;
+    font-size: 1.2rem;
     font-weight: 700;
 }
 
 .lw-video-caption p {
     color: #93c5fd;
-    font-size: 0.95rem;
-    line-height: 1.5;
+    font-size: 0.9rem;
+    line-height: 1.45;
     margin: 0;
 }
 
+/* Meet Our Pastor Card */
+.lw-pastor-card {
+    background: linear-gradient(180deg, #101f3d 0%, #0b162c 100%);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    align-items: stretch;
+    height: 100%;
+}
+
+.lw-pastor-media img {
+    width: 100%;
+    height: 100%;
+    min-height: 220px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.lw-pastor-info {
+    padding: 20px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+}
+
+.lw-pastor-info h3 {
+    margin: 2px 0 0;
+    color: #f8fafc;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.lw-pastor-role {
+    color: #38bdf8;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.lw-pastor-info p {
+    margin: 4px 0 0;
+    color: #cbd5e1;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
 
 /* ==========================================
-   MOBILE RESPONSIVENESS
+   RESPONSIVENESS
 =========================================== */
 
-@media (max-width: 600px) {
+@media (max-width: 860px) {
+    .lw-showcase-grid {
+        grid-template-columns: 1fr;
+    }
+}
 
+@media (max-width: 600px) {
     .lw-hero {
-        padding: 35px 18px;
+        padding: 28px 16px;
     }
 
     .lw-hero h1 {
-        font-size: 2.1rem;
+        font-size: 1.9rem;
     }
 
     .lw-hero-content > p {
-        font-size: 1rem;
+        font-size: 0.92rem;
+        margin-bottom: 16px;
     }
 
     .lw-hero-buttons {
@@ -2489,21 +2522,27 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 
     .lw-btn-primary,
     .lw-btn-outline {
-       padding-top: 11px;
-       padding-bottom: 11px;
-       text-align: center;
+        text-align: center;
     }
 
-    .lw-welcome-video {
-        margin-top: 25px;
+    .lw-home-showcase {
+        padding: 20px 16px 36px;
     }
 
     .lw-video-thumbnail {
-        min-height: 200px;
+        min-height: 160px;
     }
-
 }
 
+@media (max-width: 480px) {
+    .lw-pastor-card {
+        grid-template-columns: 1fr;
+    }
+
+    .lw-pastor-media img {
+        height: 270px;
+    }
+}
 
 /* ==========================================
    PASTOR MEMORIAL - ABOUT PAGE
