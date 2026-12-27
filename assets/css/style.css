@@ -2544,6 +2544,71 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     }
 }
 
+.rn-featured {
+    padding: 40px 20px;
+}
+
+.rn-featured h2 {
+    margin-bottom: 20px;
+}
+
+.rn-scroll-container {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 8px 4px 20px; /* Extra top/bottom room so hover lift doesn't clip */
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+}
+
+.rn-card {
+    flex: 0 0 180px;
+    scroll-snap-align: start;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.rn-thumb-wrap {
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.rn-thumb {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.28s ease;
+}
+
+.rn-title {
+    margin-top: 10px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+}
+
+/* Hover & Keyboard Focus Action */
+.rn-card:hover .rn-thumb-wrap,
+.rn-card:focus-visible .rn-thumb-wrap {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+    box-shadow: 0 14px 24px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(56, 189, 248, 0.35);
+}
+
+.rn-card:hover .rn-thumb,
+.rn-card:focus-visible .rn-thumb {
+    transform: scale(1.06);
+}
+
+.rn-card:hover .rn-title,
+.rn-card:focus-visible .rn-title {
+    color: #38bdf8;
+}
+
 /* ==========================================
    PASTOR MEMORIAL - ABOUT PAGE
 =========================================== */
