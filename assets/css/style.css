@@ -179,7 +179,7 @@ html {
 }
 
 /* ==========================================================================
-   MODERN SLIDER THEME TOGGLE
+   3. MODERN SLIDER THEME TOGGLE
    ========================================================================== */
 .btn-theme-toggle {
     background-color: var(--bg-light);
@@ -227,7 +227,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================================================
-   3. HERO VIEWPORT LAYER WITH TEXT OVERLAY
+   4. HERO VIEWPORT LAYER WITH TEXT OVERLAY
    ========================================================================== */
 .hero-viewport {
     background: linear-gradient(rgba(15, 23, 42, 0.5), rgba(15, 23, 42, 0.7)), 
@@ -270,7 +270,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================================================
-   A MISSION OF HOPE SUB-PAGE STYLES
+   5. A MISSION OF HOPE SUB-PAGE STYLES
    ========================================================================== */
 
 /* --- Hero Backdrop --- */
@@ -551,7 +551,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================================================
-   LWCC BELIEFS STYLES
+   6. LWCC BELIEFS STYLES
    ========================================================================== */
 
 .btn-primary {
@@ -614,7 +614,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================================================
-   HIGH-ENERGY BENTO POWER GRID
+  7. HIGH-ENERGY BENTO POWER GRID
    ========================================================================== */
 .singles-bento-grid {
     display: grid;
@@ -747,7 +747,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================================================
-   6. GLOBAL FOOTER
+   8. GLOBAL FOOTER
    ========================================================================== */
 .global-footer {
     background-color: #0f172a;
@@ -840,7 +840,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================================================
-   7. RESPONSIVE DESIGN BREAKPOINTS
+   9. RESPONSIVE DESIGN BREAKPOINTS
    ========================================================================== */
 @media (max-width: 768px) {
     .global-header {
@@ -878,7 +878,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================================================
-   8. DONATE PAGE SPECIFIC LAYOUTS
+   10. DONATE PAGE SPECIFIC LAYOUTS
    ========================================================================== */
 .donate-container {
     max-width: var(--max-width);
@@ -1100,7 +1100,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================================================
-   9. MINISTRIES DIRECTORY GRID LAYOUTS
+   11. MINISTRIES DIRECTORY GRID LAYOUTS
    ========================================================================== */
 .ministries-container {
     max-width: var(--max-width);
@@ -1223,7 +1223,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================================================
-   HORIZONTAL 6-CARD ROW LAYOUT & HOVER ZOOM EFFECT
+  12. HORIZONTAL 6-CARD ROW LAYOUT & HOVER ZOOM EFFECT
    ========================================================================== */
 .events-scroll-row {
     overflow: hidden;
@@ -1274,7 +1274,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================================================
-   10. MEDIA & RESOURCES HUB LAYOUTS
+   13. MEDIA & RESOURCES HUB LAYOUTS
    ========================================================================== */
 
 .media-split-row,
@@ -1434,30 +1434,15 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     color: #334155;
 }
 
-.media-access {
-    box-sizing: border-box;
-    max-width: 500px;
-    margin: 0 auto;
-    padding: clamp(20px, 5vw, 40px);
-    background: #f1f5f9;
-    border-radius: 12px;
-}
-
-.qr-box {
-    width: fit-content;
-    max-width: 100%;
-    box-sizing: border-box;
-    margin: 16px auto;
-    padding: 16px;
-    background: #ffffff;
-    border-radius: 12px;
-}
-
-.qr-box img {
+.qr-code {
     display: block;
-    width: 180px;
+    box-sizing: border-box;
+    width: 200px;
     max-width: 100%;
     height: auto;
+    margin: 20px auto;
+    padding: 10px;
+    background: #ffffff;
 }
 
 .reading-plan-banner {
@@ -1520,7 +1505,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================================================
-   11. ABOUT US & STAFF LAYOUTS
+   14. ABOUT US & STAFF LAYOUTS
    ========================================================================== */
 .about-container {
     max-width: var(--max-width);
@@ -1669,7 +1654,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================================================
-   12. ANNOUNCEMENT SYSTEM UTILITIES (INFINITE NO-GAP LOOPS)
+   15. ANNOUNCEMENT SYSTEM UTILITIES (INFINITE NO-GAP LOOPS)
    ========================================================================== */
 .thumb-ticker {
     overflow: hidden;
@@ -1931,7 +1916,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================
-   Dashboard Grid & Cards
+  16. Dashboard Grid & Cards
    ========================== */
 .dashboard-container {
     max-width: 1200px;
@@ -1966,7 +1951,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================
-   Form Controls
+   17. Form Controls
    ========================== */
 .form-group {
     margin-bottom: 20px;
@@ -1989,7 +1974,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================
-   Buttons & Actions
+   18. Buttons & Actions
    ========================== */
 .btn-primary {
     background-color: #0284c7;
@@ -2006,7 +1991,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================
-   Webmaster Control Panel Actions
+   19. Webmaster Control Panel Actions
    ========================== */
 .webmaster-actions {
     display: flex;
@@ -2049,7 +2034,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================================================
-   EVENT CARD SYSTEM & MODIFIERS
+  20. EVENT CARD SYSTEM & MODIFIERS
    ========================================================================== */
 
  .event-card {
@@ -2309,7 +2294,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 
 
 /* ==========================================
-   HOMEPAGE HERO SECTION - COMPACT
+  21. HOMEPAGE HERO SECTION - COMPACT
 =========================================== */
 
 .lw-hero {
@@ -2401,7 +2386,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================
-   WELCOME VIDEO & MEET OUR PASTOR SHOWCASE
+  22. WELCOME VIDEO & MEET OUR PASTOR SHOWCASE
 =========================================== */
 
 .lw-home-showcase {
@@ -2540,7 +2525,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================
-   RESPONSIVENESS
+  23. RESPONSIVENESS
 =========================================== */
 
 @media (max-width: 860px) {
@@ -2593,7 +2578,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================
-   RIGHTNOW MEDIA HERO
+ 24. RIGHTNOW MEDIA HERO
 =========================================== */
 
 .rn-hero {
@@ -2769,7 +2754,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================
-   PASTOR MEMORIAL - ABOUT PAGE
+   25. PASTOR MEMORIAL - ABOUT PAGE
 =========================================== */
 
 .pastor-memorial-section {
