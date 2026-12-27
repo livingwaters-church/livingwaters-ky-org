@@ -2571,11 +2571,11 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 .rn-row-mens .rn-marquee-track {
-    animation: rn-scroll-left 64s linear infinite;
+    animation: rn-scroll-left 78s linear infinite;
 }
 
 .rn-row-womens .rn-marquee-track {
-    animation: rn-scroll-left 68s linear infinite;
+    animation: rn-scroll-left 88s linear infinite;
 }
 
 /* Pause scrolling on hover/focus within a row */
