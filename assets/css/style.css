@@ -2573,7 +2573,8 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 .rn-hero-content {
-    max-width: 900px;
+    max-width: 600px;
+    width: 100%;
     margin: auto;
 }
 
