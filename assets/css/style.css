@@ -2546,30 +2546,68 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 
 .rn-featured {
     padding: 40px 20px;
+    max-width: 100%;
+    overflow-x: clip;
 }
 
 .rn-featured h2 {
     margin-bottom: 20px;
 }
 
-.rn-scroll-container {
-    display: flex;
-    gap: 20px;
-    overflow-x: auto;
-    padding: 8px 4px 20px; /* Extra top/bottom room so hover lift doesn't clip */
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
+/* Marquee Viewport */
+.rn-marquee {
+    overflow: hidden;
+    width: 100%;
+    padding: 10px 0 22px; /* Room for hover lift & shadow */
 }
 
+/* Scrolling Track */
+.rn-marquee-track {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+    width: max-content;
+    will-change: transform;
+}
+
+.rn-row-mens .rn-marquee-track {
+    animation: rn-scroll-left 64s linear infinite;
+}
+
+.rn-row-womens .rn-marquee-track {
+    animation: rn-scroll-left 68s linear infinite;
+}
+
+/* Pause scrolling on hover/focus within a row */
+.rn-marquee:hover .rn-marquee-track,
+.rn-marquee:focus-within .rn-marquee-track {
+    animation-play-state: paused;
+}
+
+@keyframes rn-scroll-left {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(calc(-50% - 10px));
+    }
+}
+
+/* Individual Card */
 .rn-card {
     flex: 0 0 180px;
-    scroll-snap-align: start;
+    width: 180px;
+    min-width: 180px;
+    max-width: 180px;
+    box-sizing: border-box;
     text-decoration: none;
     color: inherit;
     display: block;
 }
 
 .rn-thumb-wrap {
+    width: 180px;
+    aspect-ratio: 2 / 3;
     border-radius: 8px;
     overflow: hidden;
     border: 1px solid rgba(56, 189, 248, 0.2);
@@ -2578,7 +2616,8 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 
 .rn-thumb {
     width: 100%;
-    aspect-ratio: 2 / 3;
+    height: 100%;
+    max-width: 100%;
     object-fit: cover;
     display: block;
     transition: transform 0.28s ease;
@@ -2588,6 +2627,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     margin-top: 10px;
     font-weight: 700;
     font-size: 0.9rem;
+    white-space: normal;
     transition: color 0.2s ease;
 }
 
@@ -2607,6 +2647,17 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 .rn-card:hover .rn-title,
 .rn-card:focus-visible .rn-title {
     color: #38bdf8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .rn-row-mens .rn-marquee-track,
+    .rn-row-womens .rn-marquee-track {
+        animation: none;
+    }
+
+    .rn-marquee {
+        overflow-x: auto;
+    }
 }
 
 /* ==========================================
