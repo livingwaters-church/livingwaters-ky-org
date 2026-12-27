@@ -2818,3 +2818,29 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     align-items: flex-start;
     justify-content: center;
 }
+
+.rn-hero {
+    min-height: 0;
+    padding: 12px 20px;
+}
+
+.rn-hero-content h1 {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    margin: 0 0 4px;
+    line-height: 1.2;
+}
+
+.rn-hero-content p {
+    font-size: 1rem;
+    margin: 0 0 4px;
+}
+
+.rn-hero-content span {
+    font-size: 0.875rem;
+}
+
+@media (max-width: 768px) {
+    .rn-hero {
+        min-height: 0;
+    }
+}
