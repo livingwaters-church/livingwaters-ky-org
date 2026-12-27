@@ -1291,9 +1291,12 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 .media-container {
+    box-sizing: border-box;
+    width: 100%;
     max-width: var(--max-width);
     margin: 60px auto;
     padding: 0 20px;
+    text-align: center;
 }
 
 .media-header {
@@ -1410,6 +1413,51 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 
 .btn-media-action:hover {
     background-color: #1e293b;
+}
+
+.media-video,
+.media-text {
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.media-video iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 8px;
+}
+
+.media-text {
+    line-height: 1.8;
+    color: #334155;
+}
+
+.media-access {
+    box-sizing: border-box;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: clamp(20px, 5vw, 40px);
+    background: #f1f5f9;
+    border-radius: 12px;
+}
+
+.qr-box {
+    width: fit-content;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 16px auto;
+    padding: 16px;
+    background: #ffffff;
+    border-radius: 12px;
+}
+
+.qr-box img {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    height: auto;
 }
 
 .reading-plan-banner {
