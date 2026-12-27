@@ -2550,7 +2550,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 
 .rn-hero {
     position: relative;
-    min-height: 420px;
+    min-height: 320px;
 
     background:
         linear-gradient(
