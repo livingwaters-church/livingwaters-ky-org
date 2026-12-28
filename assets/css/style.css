@@ -3011,3 +3011,14 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     border-top: 3px solid #60a5fa;
     padding-top: 16px;
 }
+
+a.btn-media-action,
+a.btn-media-action:visited {
+    color: #0b1220 !important;
+}
+
+a.btn-media-action:hover,
+a.btn-media-action:focus-visible {
+    background-color: #1e293b;
+    color: #ffffff !important;
+}
