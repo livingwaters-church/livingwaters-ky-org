@@ -3042,3 +3042,21 @@ a.btn-media-action:focus-visible {
     background-color: #1e293b;
     color: #ffffff !important;
 }
+
+.eof-row .eof-grid {
+    padding-top: 8px;   /* room for the cards to lift */
+}
+
+.eof-feature .eof-thumb img {
+    transition: transform 0.2s ease;
+}
+
+.eof-feature .eof-thumb:hover img,
+.eof-feature .eof-thumb:focus-visible img {
+    transform: translateY(-6px);
+}
+
+.eof-feature .eof-thumb:hover span,
+.eof-feature .eof-thumb:focus-visible span {
+    color: #60a5fa;
+}
