@@ -2812,6 +2812,15 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     animation: rn-scroll-left 88s linear infinite;
 }
 
+/* Match your existing mens/womens rules */
+.rn-row-kids .rn-marquee-track {
+    animation: rn-scroll-left 45s linear infinite; /* or whatever keyframe/direction you use */
+}
+
+.rn-marquee:hover .rn-marquee-track {
+    animation-play-state: paused;
+}
+
 /* Pause scrolling on hover/focus within a row */
 .rn-marquee:hover .rn-marquee-track,
 .rn-marquee:focus-within .rn-marquee-track {
