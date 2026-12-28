@@ -1366,6 +1366,12 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
+.media-panel a[href^="tel:"],
+.media-panel a[href^="tel:"]:visited {
+    color: #38bdf8;
+    text-decoration: underline;
+}
+
 .media-panel:hover {
     transform: translateY(-2px);
     box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
@@ -3125,10 +3131,13 @@ a.btn-media-action:focus-visible {
 .care-card a, .care-card a:visited { color: #7dd3fc; }
 
 .outreach-rollup-card {
-    background: rgba(15, 23, 42, 0.85);
-    border: 1px solid rgba(148, 163, 184, 0.22);
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 24px;
+    background: rgba(15, 23, 42, 0.72);
+    border: 1px solid rgba(148, 163, 184, 0.18);
     border-radius: 12px;
-    padding: 18px 20px;
+    padding: 16px 20px;
 }
 
 .rollup-header {
@@ -3136,33 +3145,33 @@ a.btn-media-action:focus-visible {
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
 
 .rollup-header h3 {
     margin: 0;
-    font-size: 1.15rem;
+    font-size: 1rem;
 }
 
 .rollup-badge {
-    font-size: 0.72rem;
+    font-size: 0.68rem;
     text-transform: uppercase;
     letter-spacing: 0.06em;
-    padding: 4px 8px;
+    padding: 3px 8px;
     border-radius: 999px;
-    background: rgba(148, 163, 184, 0.16);
+    background: rgba(148, 163, 184, 0.14);
     color: #cbd5e1;
     white-space: nowrap;
 }
 
 .rollup-gratitude {
-    margin: 0 0 14px;
-    padding: 10px 12px;
+    margin: 0 0 12px;
+    padding: 8px 12px;
     border-left: 3px solid #38bdf8;
-    background: rgba(30, 41, 59, 0.65);
+    background: rgba(30, 41, 59, 0.5);
     border-radius: 6px;
-    font-size: 0.9rem;
-    line-height: 1.45;
+    font-size: 0.84rem;
+    line-height: 1.4;
 }
 
 .rollup-list {
@@ -3170,27 +3179,39 @@ a.btn-media-action:focus-visible {
     margin: 0;
     padding: 0;
     display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 10px;
 }
 
 .rollup-list li {
     padding: 10px 12px;
     border-radius: 8px;
-    background: rgba(15, 23, 42, 0.6);
+    background: rgba(15, 23, 42, 0.55);
     border: 1px solid rgba(148, 163, 184, 0.12);
+    text-align: left;
+}
+
+.rollup-list strong {
+    font-size: 0.88rem;
 }
 
 .rollup-meta {
     display: block;
-    font-size: 0.78rem;
+    font-size: 0.74rem;
     color: #94a3b8;
     margin-top: 2px;
 }
 
 .rollup-list p {
     margin: 4px 0 0;
-    font-size: 0.86rem;
+    font-size: 0.8rem;
+    line-height: 1.35;
     color: #cbd5e1;
 }
 
-
+/* Stack cleanly on tablets/phones */
+@media (max-width: 768px) {
+    .rollup-list {
+        grid-template-columns: 1fr;
+    }
+}
