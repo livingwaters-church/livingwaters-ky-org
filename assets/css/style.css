@@ -329,6 +329,19 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     color: var(--text-muted);
 }
 
+.event-archive {
+    max-width: 900px;
+    margin: 32px auto;
+    padding: 0 20px;
+}
+
+.event-archive summary {
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1.2rem;
+    padding: 12px 0;
+}
+
 /* --- Off-Season Collapsible Supply Drawers (Summer Lunch & Backpack) --- */
 .offseason-supply-collapse {
     margin-top: 20px;
