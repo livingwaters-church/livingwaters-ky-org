@@ -5,24 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Men's Ministry (Gladiator Training) | Living Waters Community Church</title>
     <link rel="stylesheet" href="../assets/css/style.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
     <!-- GLOBAL NAVIGATION HEADER -->
-    <header class="global-header">
-        <div class="brand-identity">
-            <span class="brand-title">Living Waters</span>
-            <span class="brand-sub">Community Church</span>
+    <header class="global-header-wrapper">
+        <div class="global-header">
+            <a href="../index.html" class="brand-identity">
+                <img src="../assets/images/graphics/logo.png" alt="Living Waters Community Church Logo" class="brand-logo">
+                <div class="brand-text">
+                    <span class="brand-title">Living Waters</span>
+                    <span class="brand-sub">Community Church</span>
+                </div>
+            </a>
+            <nav class="nav-container">
+                <ul class="nav-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../about/index.html">About</a></li>
+                    <li><a href="index.html" class="active">Ministries</a></li>
+                    <li><a href="../media/index.html">Media</a></li>
+                    <li><a href="../calendar/index.html">Calendar</a></li>
+                    <li><a href="../rightnow/index.html">RightNow</a></li>
+                    <li>
+                        <button id="theme-toggle" class="btn-theme-toggle" aria-label="Toggle Dark/Light Mode">
+                            <span class="slider-thumb">
+                                <i id="theme-icon" class="fa-solid fa-moon"></i>
+                            </span>
+                        </button>
+                    </li>
+                    <li><a href="../donate/index.html" class="btn-nav-give">Give</a></li>
+                </ul>
+            </nav>
         </div>
-        <nav class="nav-container">
-            <ul class="nav-links">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="../about/index.html">About</a></li>
-                <li><a href="index.html" class="active">Ministries</a></li>
-                <li><a href="../media/index.html">Media</a></li>
-                <li><a href="../donate/index.html" class="btn-nav-give">Give</a></li>
-            </ul>
-        </nav>
     </header>
 
     <!-- MINISTRY SUB-PAGE SPLASH HERO -->
@@ -34,15 +50,15 @@
     </section>
 
     <main class="media-container">
-        <p style="margin-bottom: 30px;"><a href="index.html" style="color: var(--accent-blue); text-decoration: none; font-weight: 600;">&larr; Back to All Ministries</a></p>
+        <p style="margin-bottom: 30px;"><a href="index.html" style="color: var(--accent-blue); text-decoration: none; font-weight: 600;">← Back to All Ministries</a></p>
 
-        <div class="media-split-row">
-            
+        <div class="media-split-row" style="align-items: stretch;">
+
             <!-- Left Column: Core Program Details & Weekly Schedule -->
-            <div class="media-panel" style="flex: 2;">
+            <div class="media-panel" style="flex: 2; min-width: 0;">
                 <h3>As Iron Sharpens Iron</h3>
                 <p>Gladiator Training is the core vehicle for men's discipleship at Living Waters. We are focused on building godly men who lead their families with integrity, hold one another accountable, and stand firm in their faith. This isn't just about casual gatherings—it's about intentional training for life's battles.</p>
-                
+
                 <h4 style="color: var(--primary-blue); margin: 25px 0 10px 0;">Gatherings & Meeting Windows</h4>
                 <div class="media-placeholder-box" style="text-align: left; align-items: flex-start; padding: 25px; background-color: var(--bg-light);">
                     <p style="margin-bottom: 12px;"><strong>Gladiator Training Gathering:</strong> Meets the <strong>1st Saturday of each month @ 9:00 AM</strong>. This is a Bring Your Own Breakfast (BYOB) setup—bring your favorite breakfast, pull up a chair, and jump straight into the Word and table discussions.</p>
@@ -58,12 +74,12 @@
             </div>
 
             <!-- Right Column: Ministry Leader & Action Sidebar -->
-            <div class="media-panel" style="flex: 1; text-align: center; justify-content: flex-start;">
+            <div class="media-panel" style="flex: 1; min-width: 0; text-align: center; justify-content: flex-start;">
                 <div class="staff-photo-placeholder" style="margin-top: 10px;">👤</div>
                 <h4>Ministry Leadership</h4>
                 <span class="staff-role" style="margin-bottom: 10px;">Men's Ministry Lead</span>
                 <p style="font-size: 0.9rem; margin-bottom: 25px;">Ready to plug into a study circle, RSVP for the next breakfast gathering, or learn more about our service projects?</p>
-                
+
                 <a href="mailto:office@livingwaterschurch.org?subject=Men's Ministry (Gladiator Training) Inquiry" class="btn-media-action" style="width: 100%;">Connect with Leadership</a>
             </div>
 
@@ -71,26 +87,11 @@
     </main>
 
     <!-- GLOBAL FOOTER -->
-    <footer class="global-footer">
-        <div class="footer-grid">
-            <div class="footer-col">
-                <h4>Living Waters</h4>
-                <p>Serving God, Loving People, Changing Lives.</p>
-            </div>
-            <div class="footer-col">
-                <h4>Gathering Times</h4>
-                <p>Sunday Worship: 10:30 AM</p>
-                <p>Wednesday Bible Study: 5:00 PM</p>
-            </div>
-            <div class="footer-col">
-                <h4>Mailing Address</h4>
-                <p>PO Box 1125<br>Oak Grove, KY 42262</p>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Living Waters Community Church. All rights reserved.</p>
-        </div>
-    </footer>
+    <div id="global-footer"></div>
 
+    <!-- SCRIPTS -->
+    <script src="../assets/JS/theme.js"></script>
+    <script src="../assets/JS/ticker.js"></script>
+    <script src="../assets/JS/footer.js"></script>
 </body>
 </html>
