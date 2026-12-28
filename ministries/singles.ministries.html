@@ -22,17 +22,18 @@
       })();
     </script>
 </head>
-    
 <body>
+
     <!-- GLOBAL NAVIGATION HEADER -->
     <header class="global-header-wrapper">
         <div class="global-header">
-            <div class="brand-identity">
-                <a href="../index.html" style="text-decoration: none;">
+            <a href="../index.html" class="brand-identity">
+                <img src="../assets/images/graphics/logo.png" alt="Living Waters Community Church Logo" class="brand-logo">
+                <div class="brand-text">
                     <span class="brand-title">Living Waters</span>
-                </a>
-                <span class="brand-sub">Community Church</span>
-            </div>
+                    <span class="brand-sub">Community Church</span>
+                </div>
+            </a>
             <nav class="nav-container">
                 <ul class="nav-links">
                     <li><a href="../index.html">Home</a></li>
@@ -41,8 +42,6 @@
                     <li><a href="../media/index.html">Media</a></li>
                     <li><a href="../calendar/index.html">Calendar</a></li>
                     <li><a href="../rightnow/index.html">RightNow</a></li>
-
-                    <!-- Global Theme Toggle Slider Button -->
                     <li>
                         <button id="theme-toggle" class="btn-theme-toggle" aria-label="Toggle Dark/Light Mode">
                             <span class="slider-thumb">
@@ -50,14 +49,13 @@
                             </span>
                         </button>
                     </li>
-
                     <li><a href="../donate/index.html" class="btn-nav-give">Give</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-   <!-- HERO GRAPHIC BANNER -->
+    <!-- HERO GRAPHIC BANNER -->
     <section style="background-color: #0f172a; padding: 30px 20px; text-align: center; border-bottom: 4px solid var(--accent-blue);">
         <div style="max-width: 900px; margin: 0 auto;">
             <!-- Full graphic image scales naturally -->
@@ -70,15 +68,15 @@
             </p>
         </div>
     </section>
-    
+
     <!-- MAIN BODY WRAPPER -->
     <main class="media-container" style="padding-top: 30px;">
         <!-- Back Link Navigation Block -->
         <p style="margin-bottom: 30px;">
-            <a href="index.html" style="color: var(--accent-blue); text-decoration: none; font-weight: 600;">&larr; Back to All Ministries</a>
+            <a href="index.html" style="color: var(--accent-blue); text-decoration: none; font-weight: 600;">← Back to All Ministries</a>
         </p>
 
-     <!-- BENTO POWER GRID -->
+        <!-- BENTO POWER GRID -->
         <div class="singles-bento-grid">
             <!-- Card 1: Time -->
             <div class="bento-card bento-time">
@@ -98,7 +96,7 @@
                 <div class="bento-content">
                     <span class="bento-pill">HQ</span>
                     <h3>Living Waters CC</h3>
-                    <p>Main Campus &bull; Fellowship Hall</p>
+                    <p>Main Campus • Fellowship Hall</p>
                 </div>
             </div>
 
@@ -115,74 +113,78 @@
                 </div>
             </div>
         </div>
-        
-       <!-- SINGLES MINISTRY EVENTS SECTION -->
-<section id="events" class="ministries-container">
-    <div class="ministries-header">
-        <h2>Singles Ministry Events</h2>
-        <p>Connect, fellowship, and grow together in faith.</p>
-    </div>
 
-    <div class="ministries-grid">
-        <!-- Upcoming Event: November 2026 -->
-        <div class="event-card">
-            <img src="../assets/images/events/Single and Complete Potluck Fellowship.png" alt="Potluck Lunch-In">
-            <div class="event-card-body">
-                <span class="event-badge upcoming">Upcoming Event</span>
-                <h3>Potluck Lunch-In</h3>
-                <p class="event-details">
-                    <strong>Date:</strong> November 21, 2026<br>
-                    <strong>Time:</strong> 11:00 AM<br>
-                    <strong>Location:</strong> Living Waters Community Church<br>
-                    <em>Food, Fellowship, Faith, & Friends</em>
-                </p>
+        <!-- SINGLES MINISTRY EVENTS SECTION -->
+        <section id="events" class="ministries-container">
+            <div class="ministries-header">
+                <h2>Singles Ministry Events</h2>
+                <p>Connect, fellowship, and grow together in faith.</p>
             </div>
-        </div>
 
-        <!-- Upcoming Event: September 2026 -->
-        <div class="event-card">
-            <img src="../assets/images/events/singles ministry sept.png" alt="Bible and Breakfast Singles Ministry">
-            <div class="event-card-body">
-                <span class="event-badge archive">Event Archive</span>
-                <h3>Bible and Breakfast</h3>
-                <p class="event-details">
-                    <strong>Date:</strong> September 26, 2026<br>
-                    <strong>Time:</strong> 9:00 AM<br>
-                    <strong>Location:</strong> Living Waters Community Church<br>
-                    <em>Food, Fellowship, Faith, & Friends</em>
-                </p>
-                <div class="event-concluded-banner">
-                    Event Concluded
+            <div class="ministries-grid">
+                <!-- Past Event Archive: November 2026 -->
+                <div class="event-card event-archive">
+                    <img src="../assets/images/events/Single and Complete Potluck Fellowship.png" alt="Potluck Lunch-In">
+                    <div class="event-card-body">
+                        <span class="event-badge archive">Event Archive</span>
+                        <h3>Potluck Lunch-In</h3>
+                        <p class="event-details">
+                            <strong>Date:</strong> November 21, 2026<br>
+                            <strong>Time:</strong> 11:00 AM<br>
+                            <strong>Location:</strong> Living Waters Community Church<br>
+                            <em>Food, Fellowship, Faith, & Friends</em>
+                        </p>
+                        <div class="event-concluded-banner">
+                            Event Concluded
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Past Event Archive: September 2026 -->
+                <div class="event-card event-archive">
+                    <img src="../assets/images/events/singles ministry sept.png" alt="Bible and Breakfast Singles Ministry">
+                    <div class="event-card-body">
+                        <span class="event-badge archive">Event Archive</span>
+                        <h3>Bible and Breakfast</h3>
+                        <p class="event-details">
+                            <strong>Date:</strong> September 26, 2026<br>
+                            <strong>Time:</strong> 9:00 AM<br>
+                            <strong>Location:</strong> Living Waters Community Church<br>
+                            <em>Food, Fellowship, Faith, & Friends</em>
+                        </p>
+                        <div class="event-concluded-banner">
+                            Event Concluded
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Past Event Archive: July 2026 -->
+                <div class="event-card event-archive">
+                    <img src="../assets/images/events/725 Singles ministry Flyer.jpg" alt="Light Snacks with Heavy Conversation">
+                    <div class="event-card-body">
+                        <span class="event-badge archive">Event Archive</span>
+                        <h3>Light Snacks & Heavy Conversation</h3>
+                        <p class="event-details">
+                            <strong>Date:</strong> Saturday, July 25, 2026<br>
+                            <strong>Time:</strong> 11:00 AM<br>
+                            <strong>Location:</strong> Living Waters Community Church<br>
+                            <em>A powerful time of transparent fellowship and connection</em>
+                        </p>
+                        <div class="event-concluded-banner">
+                            Event Concluded
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-
-        <!-- Past Event Archive: July 2026 -->
-        <div class="event-card event-archive">
-            <img src="../assets/images/events/725 Singles ministry Flyer.jpg" alt="Light Snacks with Heavy Conversation">
-            <div class="event-card-body">
-                <span class="event-badge archive">Event Archive</span>
-                <h3>Light Snacks & Heavy Conversation</h3>
-                <p class="event-details">
-                    <strong>Date:</strong> Saturday, July 25, 2026<br>
-                    <strong>Time:</strong> 11:00 AM<br>
-                    <strong>Location:</strong> Living Waters Community Church<br>
-                    <em>A powerful time of transparent fellowship and connection</em>
-                </p>
-                <div class="event-concluded-banner">
-                    Event Concluded
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-</main>
+        </section>
+    </main>
 
     <!-- DYNAMIC GLOBAL FOOTER INJECTION CONTAINER -->
     <div id="global-footer"></div>
 
     <!-- SCRIPTS -->
-    <script src="../assets/JS/footer.js"></script> 
-    <script src="../assets/JS/theme.js"></script> 
+    <script src="../assets/JS/theme.js"></script>
+    <script src="../assets/JS/ticker.js"></script>
+    <script src="../assets/JS/footer.js"></script>
 </body>
 </html>
