@@ -2827,23 +2827,24 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     animation-play-state: paused;
 }
 
-/* Size Kids filmstrip cards & 16:9 thumbnails so text isn't cropped */
 .rn-row-kids .rn-card {
-    flex: 0 0 280px;       /* adjust width to control how many cards show */
+    flex: 0 0 280px;
     width: 280px;
+    min-width: 280px;
+    max-width: 280px;
+    height: auto;
 }
 
 .rn-row-kids .rn-thumb-wrap {
     width: 100%;
     aspect-ratio: 16 / 9;
-    overflow: hidden;
-    border-radius: 10px;   /* match your existing card radius if different */
+    border-radius: 8px;
 }
 
 .rn-row-kids .rn-thumb {
     width: 100%;
     height: 100%;
-    object-fit: cover;     /* use `contain` if you prefer zero cropping with bars */
+    object-fit: cover;
     display: block;
 }
 
