@@ -1505,14 +1505,36 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     max-width: 1100px;
 }
 
-.eof-thumb {
-    flex: 1 1 0;
-    min-width: 150px;
-    max-width: 260px;
+/* Essentials of Faith: one scrolling row */
+.eof-feature .eof-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 14px;
+    width: 100%;
+    overflow-x: auto;
+    padding: 8px 4px 16px;
+    scroll-snap-type: x proximity;
 }
 
-.eof-thumb img {
+.eof-feature .eof-thumb {
+    flex: 0 0 130px;
+    scroll-snap-align: start;
+    color: #ffffff;
+    text-decoration: none;
+    text-align: left;
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.eof-feature .eof-thumb img {
+    display: block;
+    width: 100%;
     aspect-ratio: 9 / 16;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 8px;
 }
 
 .eof-header {
