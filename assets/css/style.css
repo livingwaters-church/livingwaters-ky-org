@@ -1511,6 +1511,26 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     max-width: 260px;
 }
 
+.eof-thumb img {
+    aspect-ratio: 9 / 16;
+}
+
+.eof-header {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+    align-items: center;
+    gap: 24px;
+    padding: 24px;
+    margin-bottom: 24px;
+    background: #ffffff;
+    color: #111827;
+    border-radius: 12px;
+}
+
+.eof-header p { color: #111827; }
+.eof-logo { display: block; width: 100%; max-width: 360px; margin: 0 auto; }
+.eof-trailer img { display: block; width: 100%; height: auto; border-radius: 16px; }
+
 .reading-plan-banner {
     background: var(--bg-light);
     border: 1px solid #e2e8f0;
