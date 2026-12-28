@@ -2985,3 +2985,29 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
         min-height: 0;
     }
 }
+
+/* About RightNow Media */
+.media-container .media-about {
+    width: 100%;
+    max-width: 1100px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.media-container .media-about > p {
+    max-width: 800px;
+    margin: 8px auto;
+}
+
+.media-container .media-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin: 32px 0;
+    text-align: center;
+}
+
+.media-container .media-features > div {
+    border-top: 3px solid #60a5fa;
+    padding-top: 16px;
+}
