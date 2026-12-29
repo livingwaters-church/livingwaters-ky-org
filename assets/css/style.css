@@ -1653,7 +1653,314 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================================================
-   14. ABOUT US & STAFF LAYOUTS
+   14. MINISTRY SUB-PAGE & RIGHTNOW MEDIA FILMSTRIP (Men's Ministry)
+   ========================================================================== */
+
+/* Hero */
+.hero-mens {
+    background: linear-gradient(rgba(15, 23, 42, 0.34), rgba(15, 23, 42, 0.56)),
+        url('../images/ministries/Men%27s/gladiator-shield-weapon.jpg') no-repeat center 46%/cover;
+    height: 390px;
+    min-height: 360px;
+    max-height: 420px;
+    max-width: 1120px;
+    margin: 20px auto 0;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.hero-mens .hero-content {
+    text-shadow: 0 3px 18px rgba(0, 0, 0, 0.88), 0 1px 3px rgba(0, 0, 0, 0.95);
+}
+
+.hero-subtitle {
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+    color: #38bdf8;
+    font-size: 1.3rem;
+    margin-top: 10px;
+}
+
+/* Main container override for ministry sub-page */
+.media-container.ministry-page {
+    max-width: 1120px;
+    margin: 28px auto 60px;
+}
+
+/* RightNow Media Filmstrip */
+.rnm-filmstrip-section {
+    margin: 0 auto 36px;
+    text-align: left;
+}
+
+.rnm-filmstrip-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.rnm-filmstrip-header h4 {
+    margin: 0;
+    color: var(--primary-blue);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.05rem;
+}
+
+.rnm-filmstrip-header h4 i {
+    color: #38bdf8;
+}
+
+.rnm-browse-link {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.rnm-browse-link:hover {
+    text-decoration: underline;
+}
+
+.rnm-filmstrip-row {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    scroll-snap-type: x mandatory;
+}
+
+.rnm-filmstrip-row::-webkit-scrollbar {
+    height: 6px;
+}
+
+.rnm-filmstrip-row::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 999px;
+}
+
+.rnm-thumb-card {
+    flex: 0 0 260px;
+    scroll-snap-align: start;
+    background-color: var(--bg-white);
+    border: 1px solid #334155;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.rnm-thumb-card:hover {
+    transform: translateY(-2px);
+    border-color: #38bdf8;
+}
+
+.rnm-thumb-media {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.rnm-thumb-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.rnm-play-overlay {
+    position: absolute;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(56, 189, 248, 0.65);
+    color: #38bdf8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+}
+
+.rnm-thumb-body {
+    padding: 12px 14px;
+}
+
+.rnm-thumb-body strong {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--primary-blue);
+    margin-bottom: 4px;
+}
+
+.rnm-thumb-body span {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+}
+
+/* Balanced 2-Column Content Row */
+.ministry-split-row {
+    align-items: start;
+}
+
+.ministry-panel-left {
+    min-width: 0;
+    text-align: left;
+}
+
+.ministry-badge-blue {
+    background: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    margin-bottom: 12px;
+}
+
+.ministry-heading-tight {
+    margin-bottom: 10px;
+}
+
+.ministry-lead-copy {
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.ministry-subheading {
+    color: var(--primary-blue);
+    margin: 0 0 14px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ministry-subheading i {
+    color: #38bdf8;
+}
+
+/* Schedule Cards */
+.ministry-schedule-grid {
+    display: grid;
+    gap: 14px;
+}
+
+.schedule-card {
+    background-color: var(--bg-light);
+    border: 1px solid #334155;
+    border-radius: var(--radius-sm);
+    padding: 18px 20px;
+}
+
+.schedule-card--blue {
+    border-left: 4px solid #38bdf8;
+}
+
+.schedule-card--amber {
+    border-left: 4px solid #f59e0b;
+}
+
+.schedule-card-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.schedule-card-header strong {
+    font-size: 1rem;
+    color: var(--primary-blue);
+}
+
+.schedule-pill {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 3px 10px;
+    border-radius: 999px;
+}
+
+.schedule-pill--blue {
+    background: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+}
+
+.schedule-pill--amber {
+    background: rgba(245, 158, 11, 0.15);
+    color: #f59e0b;
+}
+
+.schedule-card p {
+    margin: 0;
+    font-size: 0.93rem;
+    line-height: 1.6;
+}
+
+/* Right Column Stack */
+.ministry-sidebar-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+}
+
+.ministry-leader-card {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    justify-content: flex-start;
+}
+
+.ministry-leader-card .staff-photo-placeholder {
+    margin-top: 4px;
+}
+
+.ministry-leader-card .staff-role {
+    margin-bottom: 10px;
+}
+
+.ministry-leader-card p {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.btn-full-width {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.ministry-graphic-card {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: left;
+    padding: 18px;
+}
+
+.ministry-graphic-card h4 {
+    color: var(--primary-blue);
+    margin: 0 0 12px 0;
+}
+
+.ministry-graphic-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: var(--radius-sm);
+    border: 1px solid #334155;
+}
+
+/* ==========================================================================
+   15. ABOUT US & STAFF LAYOUTS
    ========================================================================== */
 .about-container {
     max-width: var(--max-width);
@@ -1802,7 +2109,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================================================
-   15. ANNOUNCEMENT SYSTEM UTILITIES (INFINITE NO-GAP LOOPS)
+   16. ANNOUNCEMENT SYSTEM UTILITIES (INFINITE NO-GAP LOOPS)
    ========================================================================== */
 .thumb-ticker {
     overflow: hidden;
@@ -2063,9 +2370,9 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     border-radius: 10px;
 }
 
-/* ==========================
-  16. Dashboard Grid & Cards
-   ========================== */
+/* ======================================
+  17. Dashboard Grid & Cards
+   ==================================== */
 .dashboard-container {
     max-width: 1200px;
     margin: 40px auto;
@@ -2098,9 +2405,9 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     border: 1px solid #fde68a;
 }
 
-/* ==========================
-   17. Form Controls
-   ========================== */
+/* ==================================
+   18. Form Controls
+   ================================= */
 .form-group {
     margin-bottom: 20px;
 }
@@ -2121,9 +2428,9 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     box-sizing: border-box;
 }
 
-/* ==========================
-   18. Buttons & Actions
-   ========================== */
+/* ==================================
+   19. Buttons & Actions
+   ================================== */
 .btn-primary {
     background-color: #0284c7;
     color: white;
@@ -2138,9 +2445,9 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     background-color: #0369a1; 
 }
 
-/* ==========================
-   19. Webmaster Control Panel Actions
-   ========================== */
+/* ==================================
+   20. Webmaster Control Panel Actions
+   ================================== */
 .webmaster-actions {
     display: flex;
     gap: 20px;
@@ -2181,9 +2488,9 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     background-color: #1e293b; 
 }
 
-/* ==========================================================================
-  20. EVENT CARD SYSTEM & MODIFIERS
-   ========================================================================== */
+/* ===========================================
+  21. EVENT CARD SYSTEM & MODIFIERS
+   =========================================== */
 
  .event-card {
     background-color: var(--bg-white);
@@ -2440,9 +2747,8 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 
-
 /* ==========================================
-  21. HOMEPAGE HERO SECTION - COMPACT
+  22. HOMEPAGE HERO SECTION - COMPACT
 =========================================== */
 
 .lw-hero {
@@ -2534,7 +2840,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================
-  22. WELCOME VIDEO & MEET OUR PASTOR SHOWCASE
+  23. WELCOME VIDEO & MEET OUR PASTOR SHOWCASE
 =========================================== */
 
 .lw-home-showcase {
@@ -2673,7 +2979,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================
-  23. RESPONSIVENESS
+  24. RESPONSIVENESS
 =========================================== */
 
 @media (max-width: 860px) {
@@ -2726,7 +3032,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================
- 24. RIGHTNOW MEDIA HERO
+ 25. RIGHTNOW MEDIA HERO
 =========================================== */
 
 .rn-hero {
@@ -2932,7 +3238,7 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
 }
 
 /* ==========================================
-   25. PASTOR MEMORIAL - ABOUT PAGE
+   26. PASTOR MEMORIAL - ABOUT PAGE
 =========================================== */
 
 .pastor-memorial-section {
@@ -2999,7 +3305,10 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     background: #7dd3fc;
 }
 
-/* Container for Logo + Text */
+/* ======================================
+27. Container for Logo + Text 
+=========================================*/
+
 .global-header .brand-identity {
     display: inline-flex;
     flex-direction: row;
@@ -3056,7 +3365,9 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     }
 }
 
-/* About RightNow Media */
+/*==================================
+28. About RightNow Media 
+====================================*/
 .media-container .media-about {
     width: 100%;
     max-width: 1100px;
