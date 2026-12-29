@@ -41,79 +41,136 @@
         </div>
     </header>
 
-        <!-- MINISTRY SUB-PAGE SPLASH HERO -->
-    <section class="hero-viewport" style="background: linear-gradient(rgba(15, 23, 42, 0.34), rgba(15, 23, 42, 0.56)), url('../assets/images/ministries/Men%27s/gladiator-shield-weapon.jpg') no-repeat center 46%/cover; height: 390px; min-height: 360px; max-height: 420px; max-width: 1120px; margin: 20px auto 0; border-radius: var(--radius-lg); overflow: hidden;">
-        <div class="hero-content" style="text-shadow: 0 3px 18px rgba(0, 0, 0, 0.88), 0 1px 3px rgba(0, 0, 0, 0.95);">
+    <!-- MINISTRY SUB-PAGE SPLASH HERO -->
+    <section class="hero-viewport hero-mens">
+        <div class="hero-content">
             <h1>Men's Ministry</h1>
-            <p style="text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; color: #38bdf8; font-size: 1.3rem; margin-top: 10px;">Gladiator Training</p>
+            <p class="hero-subtitle">Gladiator Training</p>
         </div>
     </section>
 
-    <main class="media-container">
-        <!--<p style="margin-bottom: 30px;"><a href="index.html" style="color: var(--accent-blue); text-decoration: none; font-weight: 600;">← Back to All Ministries</a></p>-->
+    <main class="media-container ministry-page">
 
-        <div class="media-split-row" style="align-items: stretch;">
+        <!-- RIGHTNOW MEDIA VIDEO FILMSTRIP -->
+        <section class="rnm-filmstrip-section" aria-label="Gladiator Training Videos">
+            <div class="rnm-filmstrip-header">
+                <h4>
+                    <i class="fa-solid fa-film"></i>
+                    Gladiator Training Video Series
+                </h4>
+                <a href="../rightnow/index.html" class="rnm-browse-link">
+                    Browse on RightNow Media →
+                </a>
+            </div>
+
+            <div class="rnm-filmstrip-row">
+                <!-- Video 1 -->
+                <a href="../rightnow/index.html" class="rnm-thumb-card">
+                    <div class="rnm-thumb-media">
+                        <!-- Replace with <img src="../assets/images/ministries/Men%27s/thumb-1.jpg" alt="Session 1"> -->
+                        <div class="rnm-play-overlay"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="rnm-thumb-body">
+                        <strong>Session 1: Standing Firm</strong>
+                        <span>RightNow Media • Men's Study</span>
+                    </div>
+                </a>
+
+                <!-- Video 2 -->
+                <a href="../rightnow/index.html" class="rnm-thumb-card">
+                    <div class="rnm-thumb-media">
+                        <div class="rnm-play-overlay"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="rnm-thumb-body">
+                        <strong>Session 2: Iron Sharpens Iron</strong>
+                        <span>RightNow Media • Men's Study</span>
+                    </div>
+                </a>
+
+                <!-- Video 3 -->
+                <a href="../rightnow/index.html" class="rnm-thumb-card">
+                    <div class="rnm-thumb-media">
+                        <div class="rnm-play-overlay"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="rnm-thumb-body">
+                        <strong>Session 3: Leading with Integrity</strong>
+                        <span>RightNow Media • Men's Study</span>
+                    </div>
+                </a>
+
+                <!-- Video 4 -->
+                <a href="../rightnow/index.html" class="rnm-thumb-card">
+                    <div class="rnm-thumb-media">
+                        <div class="rnm-play-overlay"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="rnm-thumb-body">
+                        <strong>Session 4: Answering the Call</strong>
+                        <span>RightNow Media • Men's Study</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- BALANCED 2-COLUMN CONTENT ROW -->
+        <div class="media-split-row ministry-split-row">
 
             <!-- Left Column: Core Program Details & Weekly Schedule -->
-        <div class="media-panel" style="flex: 2; min-width: 0; text-align: left;">
-            <span class="panel-badge" style="background: rgba(56, 189, 248, 0.15); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.3); margin-bottom: 12px;">
-                Proverbs 27:17
-            </span>
-            <h3 style="margin-bottom: 10px;">As Iron Sharpens Iron</h3>
-            <p style="line-height: 1.7; margin-bottom: 24px;">
-                Gladiator Training is the core vehicle for men's discipleship at Living Waters. We are focused on building godly men who lead their families with integrity, hold one another accountable, and stand firm in their faith. This isn't just about casual gatherings—it's about intentional training for life's battles.
-            </p>
-        
-            <h4 style="color: var(--primary-blue); margin: 0 0 14px 0; display: flex; align-items: center; gap: 8px;">
-                <i class="fa-solid fa-calendar-check" style="color: #38bdf8;"></i>
-                Gatherings & Meeting Windows
-            </h4>
-        
-            <div style="display: grid; gap: 14px;">
-                <!-- Monthly Gathering Card -->
-                <div style="background-color: var(--bg-light); border: 1px solid #334155; border-left: 4px solid #38bdf8; border-radius: var(--radius-sm); padding: 18px 20px;">
-                    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px;">
-                        <strong style="font-size: 1rem; color: var(--primary-blue);">Gladiator Training Gathering</strong>
-                        <span style="font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; background: rgba(56, 189, 248, 0.15); color: #38bdf8; padding: 3px 10px; border-radius: 999px;">
-                            1st Saturday • 9:00 AM
-                        </span>
+            <div class="media-panel ministry-panel-left">
+                <span class="panel-badge ministry-badge-blue">Proverbs 27:17</span>
+                <h3 class="ministry-heading-tight">As Iron Sharpens Iron</h3>
+                <p class="ministry-lead-copy">
+                    Gladiator Training is the core vehicle for men's discipleship at Living Waters. We are focused on building godly men who lead their families with integrity, hold one another accountable, and stand firm in their faith. This isn't just about casual gatherings—it's about intentional training for life's battles.
+                </p>
+
+                <h4 class="ministry-subheading">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Gatherings & Meeting Windows
+                </h4>
+
+                <div class="ministry-schedule-grid">
+                    <!-- Monthly Gathering Card -->
+                    <div class="schedule-card schedule-card--blue">
+                        <div class="schedule-card-header">
+                            <strong>Gladiator Training Gathering</strong>
+                            <span class="schedule-pill schedule-pill--blue">1st Saturday • 9:00 AM</span>
+                        </div>
+                        <p>
+                            This is a Bring Your Own Breakfast (BYOB) setup—bring your favorite breakfast, pull up a chair, and jump straight into the Word and table discussions.
+                        </p>
                     </div>
-                    <p style="margin: 0; font-size: 0.93rem; line-height: 1.6;">
-                        This is a Bring Your Own Breakfast (BYOB) setup—bring your favorite breakfast, pull up a chair, and jump straight into the Word and table discussions.
-                    </p>
-                </div>
-        
-                <!-- Service Projects Card -->
-                <div style="background-color: var(--bg-light); border: 1px solid #334155; border-left: 4px solid #f59e0b; border-radius: var(--radius-sm); padding: 18px 20px;">
-                    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px;">
-                        <strong style="font-size: 1rem; color: var(--primary-blue);">Service & Action Projects</strong>
-                        <span style="font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; background: rgba(245, 158, 11, 0.15); color: #f59e0b; padding: 3px 10px; border-radius: 999px;">
-                            As Needed
-                        </span>
+
+                    <!-- Service Projects Card -->
+                    <div class="schedule-card schedule-card--amber">
+                        <div class="schedule-card-header">
+                            <strong>Service & Action Projects</strong>
+                            <span class="schedule-pill schedule-pill--amber">As Needed</span>
+                        </div>
+                        <p>
+                            Periodic hands-on deployment teams assisting with building maintenance, community work days, and emergency assistance projects.
+                        </p>
                     </div>
-                    <p style="margin: 0; font-size: 0.93rem; line-height: 1.6;">
-                        Periodic hands-on deployment teams assisting with building maintenance, community work days, and emergency assistance projects.
-                    </p>
                 </div>
             </div>
-               <!-- Gladiator Activities & Fellowship Graphic -->
-                <div style="margin-top: 25px;">
-                    <h4 style="color: var(--primary-blue); margin: 0 0 15px 0;">Gladiator Activities & Fellowship</h4>
+
+            <!-- Right Column: Ministry Leadership + Activities Graphic -->
+            <div class="ministry-sidebar-stack">
+                <div class="media-panel ministry-leader-card">
+                    <div class="staff-photo-placeholder">👤</div>
+                    <h4>Ministry Leadership</h4>
+                    <span class="staff-role">Men's Ministry Lead</span>
+                    <p>Ready to plug into a study circle, RSVP for the next breakfast gathering, or learn more about our service projects?</p>
+
+                    <a href="mailto:office@livingwaterschurch.org?subject=Men's Ministry (Gladiator Training) Inquiry" class="btn-media-action btn-full-width">Connect with Leadership</a>
+                </div>
+
+                <!-- Gladiator Activities & Fellowship Graphic -->
+                <div class="media-panel ministry-graphic-card">
+                    <h4>Gladiator Activities & Fellowship</h4>
                     <img src="../assets/images/ministries/Men%27s/gladiator-activities.jpeg"
                          alt="Men's Ministry Proverbs 27:17 — Gladiator Activities & Fellowship: Accountability Groups, BYOB Breakfasts, and Community Service"
-                         style="width: 100%; height: auto; display: block; border-radius: var(--radius-lg); border: 1px solid #334155; box-shadow: var(--card-shadow);"
+                         class="ministry-graphic-img"
                          loading="lazy">
                 </div>
-            </div>
-
-            <!-- Right Column: Ministry Leader & Action Sidebar -->
-            <div class="media-panel" style="flex: 1; min-width: 0; text-align: center; justify-content: flex-start;">
-                <div class="staff-photo-placeholder" style="margin-top: 10px;">👤</div>
-                <h4>Ministry Leadership</h4>
-                <span class="staff-role" style="margin-bottom: 10px;">Men's Ministry Lead</span>
-                <p style="font-size: 0.9rem; margin-bottom: 25px;">Ready to plug into a study circle, RSVP for the next breakfast gathering, or learn more about our service projects?</p>
-
-                <a href="mailto:office@livingwaterschurch.org?subject=Men's Ministry (Gladiator Training) Inquiry" class="btn-media-action" style="width: 100%;">Connect with Leadership</a>
             </div>
 
         </div>
