@@ -1744,6 +1744,60 @@ body[data-theme="dark"] .btn-theme-toggle .slider-thumb {
     border-radius: 999px;
 }
 
+/* ==========================================
+   RIGHTNOW MEDIA MARQUEE - MEN'S MINISTRY
+=========================================== */
+
+.rn-row-mens {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.rn-row-mens .rn-marquee-track {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    gap: 18px;
+    width: max-content;
+}
+
+.rn-row-mens .rn-card {
+    flex: 0 0 240px;
+    width: 240px;
+    min-width: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.rn-row-mens .rn-thumb-wrap {
+    width: 100%;
+    height: 135px;
+    overflow: hidden;
+    position: relative;
+    border-radius: 8px;
+    background: #0f172a;
+}
+
+.rn-row-mens .rn-thumb {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.rn-row-mens .rn-title {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--primary-blue);
+    margin: 8px 0 0;
+    line-height: 1.4;
+}
+
 .rnm-thumb-card {
     flex: 0 0 260px;
     scroll-snap-align: start;
